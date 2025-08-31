@@ -1,0 +1,42 @@
+@import "tailwindcss";
+ @font-face {
+    font-family: font1;
+    src: url(../public/fonts/Lausanne-300.woff2);
+ }
+ @font-face {
+    font-family: font2;
+    src: url(../public/fonts/Lausanne-500.woff2);
+ }
+ body{
+    background-color: rgb(24, 24, 24);
+
+ }
+ .movex{
+   
+   animation-name: moveAnimation;
+   animation-duration: 10s;
+   animation-timing-function: linear;
+   animation-iteration-count: infinite;
+ }
+ 
+
+ @keyframes moveAnimation {
+   from{
+      transform: translateX(0);
+   }
+   to{
+      transform: translateX(-100%);
+   }
+
+  
+   
+ }
+ .movelink{
+      opacity: 0;
+      transition: all ease 0.15s;
+   }
+.link:hover .movelink{
+   opacity: 1;
+
+
+}
